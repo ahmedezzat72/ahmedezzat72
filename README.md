@@ -9,6 +9,9 @@ I help restaurant and small-business owners turn daily transactions into reconci
 Portfolio (SAMPLE work): https://ahmedezzat72.github.io/ · GitHub projects: https://github.com/ahmedezzat72
 
 ## Featured projects
+- [Restaurant Multi-Branch Finance ERP](https://github.com/ahmedezzat72/restaurant-multi-branch-finance-erp) — daily sales & collections reconciliation, commissions, cash differences, branch P&L & prime cost; [live demo](https://ahmedezzat72.github.io/restaurant-multi-branch-finance-erp/). SAMPLE data.
+- [Trading & Inventory ERP](https://github.com/ahmedezzat72/trading-inventory-erp) — Arabic RTL invoices, stock valuation, AR/AP aging & reorder alerts; [live demo](https://ahmedezzat72.github.io/trading-inventory-erp/). SAMPLE data.
+- [Payroll, Advances & Deductions Control](https://github.com/ahmedezzat72/payroll-advances-control) — cross-branch advances, payslips, zero-difference checks; [live demo](https://ahmedezzat72.github.io/payroll-advances-control/). SAMPLE data.
 - [Restaurant Financial Reporting in Excel](https://github.com/ahmedezzat72/restaurant-financial-reporting-excel) — monthly P&L, daily sales and collections reconciliation, weekly prime cost, and dish costing.
 - [Excel Accounting System & Dashboard](https://github.com/ahmedezzat72/excel-accounting-system-dashboard) — linked sales, expenses, treasury and inventory-variance workbooks.
 - [Cash Flow, Treasury & Reconciliation](https://github.com/ahmedezzat72/cash-flow-treasury-reconciliation) — cash flow, daily treasury, bank reconciliation, and delivery-platform commission reconciliation.
