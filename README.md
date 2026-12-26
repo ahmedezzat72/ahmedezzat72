@@ -10,6 +10,7 @@ Portfolio (SAMPLE work): https://ahmedezzat72.github.io/ · GitHub projects: htt
 
 ## Featured projects
 
+- [Mizan ERP | ميزان](https://github.com/ahmedezzat72/mizan-erp) — original Arabic RTL ERP web app: accounting, sales & customers, purchases & suppliers, inventory, treasury & bank, HR/payroll, reports and smart import; [live demo](https://ahmedezzat72.github.io/mizan-erp/). SAMPLE data.
 - [Bank Reconciliation Control](https://github.com/ahmedezzat72/bank-reconciliation-control) — VaultRecon Arabic RTL matching, deposits in transit, outstanding cheques & adjusted balances; [live demo](https://ahmedezzat72.github.io/bank-reconciliation-control/). SAMPLE data.
 - [VAT & ETA Preparation Tracker](https://github.com/ahmedezzat72/vat-eta-preparation-tracker) — Arabic RTL VAT/e-invoice data preparation, withholding receipts & handoff pack (preparation only, not tax filing); [live demo](https://ahmedezzat72.github.io/vat-eta-preparation-tracker/). SAMPLE data.
 - [Android Accountant Toolkit](https://github.com/ahmedezzat72/android-accountant-toolkit) — عدّة المحاسب Arabic RTL offline Kotlin/Jetpack Compose toolkit (prime cost, break-even, depreciation, loan, cash count, journal checker, checklist); source only, APK pending. SAMPLE data.
@@ -33,6 +34,7 @@ Portfolio (SAMPLE work): https://ahmedezzat72.github.io/ · GitHub projects: htt
 - [Import Shipment Landed Cost Tracker](https://github.com/ahmedezzat72/import-shipment-landed-cost-tracker) — Arabic RTL landed-cost allocation by value, quantity or weight, with documents checklist and Excel workbook builder; [live demo](https://ahmedezzat72.github.io/import-shipment-landed-cost-tracker/). SAMPLE data.
 - [Customer Collections & Credit Control](https://github.com/ahmedezzat72/customer-collections-credit-control) — Arabic RTL AR aging as-of any date, promises to pay, collection tasks, credit limits/holds, partial receipt allocation & DSO KPIs (web + Excel); [live demo](https://ahmedezzat72.github.io/customer-collections-credit-control/). Fictional SAMPLE data only.
 - [Restaurant Recipe & Menu Costing](https://github.com/ahmedezzat72/restaurant-recipe-menu-costing) — Arabic RTL ingredient BOM with waste/yield gross-up, dish cost, food-cost %, margin, menu-engineering classification & price-sensitivity scenarios (web + Excel); [live demo](https://ahmedezzat72.github.io/restaurant-recipe-menu-costing/). Fictional SAMPLE data only.
+- [Cash & Treasury Daily Control](https://github.com/ahmedezzat72/cash-treasury-daily-control) — SafeDay Arabic RTL branch-day treasury close, denomination count, shortage/surplus follow-up & continuity checks (web + Excel); [live demo](https://ahmedezzat72.github.io/cash-treasury-daily-control/). Fictional SAMPLE data only.
 - [Portfolio website](https://ahmedezzat72.github.io/) — SAMPLE Excel systems, live tools and platform links.
 
 ## Core work
