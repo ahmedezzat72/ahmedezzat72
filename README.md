@@ -9,6 +9,9 @@ I help restaurant and small-business owners turn daily transactions into reconci
 Portfolio (SAMPLE work): https://ahmedezzat72.github.io/ · GitHub projects: https://github.com/ahmedezzat72
 
 ## Featured projects
+- [Services & Projects ERP](https://github.com/ahmedezzat72/services-projects-erp) — Arabic RTL contracts, billable hours, WIP, retainers, project margin & AR aging; [live demo](https://ahmedezzat72.github.io/services-projects-erp/). SAMPLE data.
+- [E-commerce Seller Finance](https://github.com/ahmedezzat72/ecommerce-seller-finance) — SellerLedger payout reconciliation, channel commissions, gateway fees & SKU margin; [live demo](https://ahmedezzat72.github.io/ecommerce-seller-finance/). SAMPLE data.
+- [Fixed Assets, Budget & Forecast](https://github.com/ahmedezzat72/fixed-assets-budget-forecast) — Arabic RTL fixed-assets register, depreciation, disposals, budget vs actual & forecast; [live demo](https://ahmedezzat72.github.io/fixed-assets-budget-forecast/). SAMPLE data.
 - [Restaurant Multi-Branch Finance ERP](https://github.com/ahmedezzat72/restaurant-multi-branch-finance-erp) — daily sales & collections reconciliation, commissions, cash differences, branch P&L & prime cost; [live demo](https://ahmedezzat72.github.io/restaurant-multi-branch-finance-erp/). SAMPLE data.
 - [Trading & Inventory ERP](https://github.com/ahmedezzat72/trading-inventory-erp) — Arabic RTL invoices, stock valuation, AR/AP aging & reorder alerts; [live demo](https://ahmedezzat72.github.io/trading-inventory-erp/). SAMPLE data.
 - [Payroll, Advances & Deductions Control](https://github.com/ahmedezzat72/payroll-advances-control) — cross-branch advances, payslips, zero-difference checks; [live demo](https://ahmedezzat72.github.io/payroll-advances-control/). SAMPLE data.
