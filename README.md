@@ -9,6 +9,9 @@ I help restaurant and small-business owners turn daily transactions into reconci
 Portfolio (SAMPLE work): https://ahmedezzat72.github.io/ · GitHub projects: https://github.com/ahmedezzat72
 
 ## Featured projects
+- [Bank Reconciliation Control](https://github.com/ahmedezzat72/bank-reconciliation-control) — VaultRecon Arabic RTL matching, deposits in transit, outstanding cheques & adjusted balances; [live demo](https://ahmedezzat72.github.io/bank-reconciliation-control/). SAMPLE data.
+- [VAT & ETA Preparation Tracker](https://github.com/ahmedezzat72/vat-eta-preparation-tracker) — Arabic RTL VAT/e-invoice data preparation, withholding receipts & handoff pack (preparation only, not tax filing); [live demo](https://ahmedezzat72.github.io/vat-eta-preparation-tracker/). SAMPLE data.
+- [Android Accountant Toolkit](https://github.com/ahmedezzat72/android-accountant-toolkit) — عدّة المحاسب Arabic RTL offline Kotlin/Jetpack Compose toolkit (prime cost, break-even, depreciation, loan, cash count, journal checker, checklist); source only, APK pending. SAMPLE data.
 - [Clinic & Pharmacy Finance](https://github.com/ahmedezzat72/clinic-pharmacy-finance) — MedLedger Arabic RTL services revenue, insurance claims aging, pharmacy expiry/reorder & branch P&L; [live demo](https://ahmedezzat72.github.io/clinic-pharmacy-finance/). SAMPLE data.
 - [Construction Job Costing](https://github.com/ahmedezzat72/construction-job-costing) — Arabic RTL BOQ budget, progress billings, retention, WIP & forecast margin; [live demo](https://ahmedezzat72.github.io/construction-job-costing/). SAMPLE data.
 - [Small-Business Starter Books](https://github.com/ahmedezzat72/small-business-starter-books) — Arabic RTL chart of accounts, journal entries, trial balance, P&L & balance sheet; [live demo](https://ahmedezzat72.github.io/small-business-starter-books/). SAMPLE data.
