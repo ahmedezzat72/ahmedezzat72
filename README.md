@@ -9,6 +9,7 @@ I help restaurant and small-business owners turn daily transactions into reconci
 Portfolio (SAMPLE work): https://ahmedezzat72.github.io/ · GitHub projects: https://github.com/ahmedezzat72
 
 ## Featured projects
+
 - [Bank Reconciliation Control](https://github.com/ahmedezzat72/bank-reconciliation-control) — VaultRecon Arabic RTL matching, deposits in transit, outstanding cheques & adjusted balances; [live demo](https://ahmedezzat72.github.io/bank-reconciliation-control/). SAMPLE data.
 - [VAT & ETA Preparation Tracker](https://github.com/ahmedezzat72/vat-eta-preparation-tracker) — Arabic RTL VAT/e-invoice data preparation, withholding receipts & handoff pack (preparation only, not tax filing); [live demo](https://ahmedezzat72.github.io/vat-eta-preparation-tracker/). SAMPLE data.
 - [Android Accountant Toolkit](https://github.com/ahmedezzat72/android-accountant-toolkit) — عدّة المحاسب Arabic RTL offline Kotlin/Jetpack Compose toolkit (prime cost, break-even, depreciation, loan, cash count, journal checker, checklist); source only, APK pending. SAMPLE data.
@@ -25,6 +26,7 @@ Portfolio (SAMPLE work): https://ahmedezzat72.github.io/ · GitHub projects: htt
 - [Excel Accounting System & Dashboard](https://github.com/ahmedezzat72/excel-accounting-system-dashboard) — linked sales, expenses, treasury and inventory-variance workbooks.
 - [Cash Flow, Treasury & Reconciliation](https://github.com/ahmedezzat72/cash-flow-treasury-reconciliation) — cash flow, daily treasury, bank reconciliation, and delivery-platform commission reconciliation.
 - [Accounting Web Tools & Games](https://github.com/ahmedezzat72/accounting-web-tools-and-game) — Arabic RTL suite with 16 practical accounting tools and 5 accounting games; [live site](https://ahmedezzat72.github.io/accounting-web-tools-and-game/). Examples use fictional SAMPLE data.
+- [Month-End Reporting Control Tower](https://github.com/ahmedezzat72/month-end-reporting-control-tower) — Arabic RTL month-end task calendar, journal readiness, trial-balance movement review, P&L variance explanations & evidence checklist; [live demo](https://ahmedezzat72.github.io/month-end-reporting-control-tower/). SAMPLE data.
 - [Android Accounting Quiz](https://github.com/ahmedezzat72/android-accounting-quiz) — Arabic RTL Android learning app (Kotlin + Jetpack Compose); APK/release pending — build from source for now.
 - [Supplier Payables Aging Tracker](https://github.com/ahmedezzat72/supplier-payables-aging-tracker) — Arabic RTL supplier payables aging, withholding, net due and payment priority, with Excel workbook; [live demo](https://ahmedezzat72.github.io/supplier-payables-aging-tracker/). SAMPLE data only.
 - [Inventory Count Variance Control](https://github.com/ahmedezzat72/inventory-count-variance-control) — Arabic RTL book vs counted quantity, recount flags and Excel workbook builder; [live demo](https://ahmedezzat72.github.io/inventory-count-variance-control/). SAMPLE data only.
