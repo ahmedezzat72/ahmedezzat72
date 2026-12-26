@@ -9,6 +9,9 @@ I help restaurant and small-business owners turn daily transactions into reconci
 Portfolio (SAMPLE work): https://ahmedezzat72.github.io/ · GitHub projects: https://github.com/ahmedezzat72
 
 ## Featured projects
+- [Clinic & Pharmacy Finance](https://github.com/ahmedezzat72/clinic-pharmacy-finance) — MedLedger Arabic RTL services revenue, insurance claims aging, pharmacy expiry/reorder & branch P&L; [live demo](https://ahmedezzat72.github.io/clinic-pharmacy-finance/). SAMPLE data.
+- [Construction Job Costing](https://github.com/ahmedezzat72/construction-job-costing) — Arabic RTL BOQ budget, progress billings, retention, WIP & forecast margin; [live demo](https://ahmedezzat72.github.io/construction-job-costing/). SAMPLE data.
+- [Small-Business Starter Books](https://github.com/ahmedezzat72/small-business-starter-books) — Arabic RTL chart of accounts, journal entries, trial balance, P&L & balance sheet; [live demo](https://ahmedezzat72.github.io/small-business-starter-books/). SAMPLE data.
 - [Services & Projects ERP](https://github.com/ahmedezzat72/services-projects-erp) — Arabic RTL contracts, billable hours, WIP, retainers, project margin & AR aging; [live demo](https://ahmedezzat72.github.io/services-projects-erp/). SAMPLE data.
 - [E-commerce Seller Finance](https://github.com/ahmedezzat72/ecommerce-seller-finance) — SellerLedger payout reconciliation, channel commissions, gateway fees & SKU margin; [live demo](https://ahmedezzat72.github.io/ecommerce-seller-finance/). SAMPLE data.
 - [Fixed Assets, Budget & Forecast](https://github.com/ahmedezzat72/fixed-assets-budget-forecast) — Arabic RTL fixed-assets register, depreciation, disposals, budget vs actual & forecast; [live demo](https://ahmedezzat72.github.io/fixed-assets-budget-forecast/). SAMPLE data.
