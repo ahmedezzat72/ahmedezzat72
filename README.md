@@ -1,21 +1,25 @@
 # Ahmed Ezzat Ahmed
 
-**Accountant | Financial Reporting, Restaurant P&L, Revenue Reconciliation & Excel Accounting Systems**  
+**Accountant | Financial Reporting, Restaurant P&L, Revenue Reconciliation & Excel Accounting Systems**
+
 Cairo, Egypt · Remote
 
 I help restaurant and small-business owners turn daily transactions into reconciled monthly numbers: branch P&L reports, daily sales versus collections, delivery and payment-gateway commission checks, cash-flow and treasury reports, and practical Excel systems with built-in controls.
 
-## Featured projects
+Portfolio (SAMPLE work): https://ahmedezzat72.github.io/ · GitHub projects: https://github.com/ahmedezzat72
 
+## Featured projects
 - [Restaurant Financial Reporting in Excel](https://github.com/ahmedezzat72/restaurant-financial-reporting-excel) — monthly P&L, daily sales and collections reconciliation, weekly prime cost, and dish costing.
 - [Excel Accounting System & Dashboard](https://github.com/ahmedezzat72/excel-accounting-system-dashboard) — linked sales, expenses, treasury and inventory-variance workbooks.
 - [Cash Flow, Treasury & Reconciliation](https://github.com/ahmedezzat72/cash-flow-treasury-reconciliation) — cash flow, daily treasury, bank reconciliation, and delivery-platform commission reconciliation.
 - [Accounting Web Tools & Games](https://github.com/ahmedezzat72/accounting-web-tools-and-game) — Arabic RTL suite with 16 practical accounting tools and 5 accounting games; [live site](https://ahmedezzat72.github.io/accounting-web-tools-and-game/). Examples use fictional SAMPLE data.
-- [Android Accounting Quiz](https://github.com/ahmedezzat72/android-accounting-quiz) — Arabic RTL Android learning app (Kotlin + Jetpack Compose) with an accounting quiz, journal-entry game, and quick calculators using fictional SAMPLE data; APK/release pending — build from source for now.
-- [Portfolio website](https://ahmedezzat72.github.io/)
+- [Android Accounting Quiz](https://github.com/ahmedezzat72/android-accounting-quiz) — Arabic RTL Android learning app (Kotlin + Jetpack Compose); APK/release pending — build from source for now.
+- [Supplier Payables Aging Tracker](https://github.com/ahmedezzat72/supplier-payables-aging-tracker) — Arabic RTL supplier payables aging, withholding, net due and payment priority, with Excel workbook; [live demo](https://ahmedezzat72.github.io/supplier-payables-aging-tracker/). SAMPLE data only.
+- [Inventory Count Variance Control](https://github.com/ahmedezzat72/inventory-count-variance-control) — Arabic RTL book vs counted quantity, recount flags and Excel workbook builder; [live demo](https://ahmedezzat72.github.io/inventory-count-variance-control/). SAMPLE data only.
+- [Import Shipment Landed Cost Tracker](https://github.com/ahmedezzat72/import-shipment-landed-cost-tracker) — Arabic RTL landed-cost allocation by value, quantity or weight, with documents checklist and Excel workbook builder; [live demo](https://ahmedezzat72.github.io/import-shipment-landed-cost-tracker/). SAMPLE data.
+- [Portfolio website](https://ahmedezzat72.github.io/) — SAMPLE Excel systems, live tools and platform links.
 
 ## Core work
-
 - Monthly and year-to-date restaurant P&L by branch
 - Daily sales reconciliation against cash, cards, Paymob/Mobycash and delivery-platform collections
 - Cash-difference follow-up and commission reconciliation
@@ -24,15 +28,13 @@ I help restaurant and small-business owners turn daily transactions into reconci
 - Monthly rollover templates with input controls and reconciliation checks
 
 ## Experience
-
-Accountant with experience since January 2024. Currently responsible for financial reporting and revenue reconciliation across three restaurant branches. Previous progression at ODAK Technology Trade covered inventory and cash, treasury and accounts receivable, ERP and general accounting, import documentation, and part-time accounting control and expense review.
+Accountant with experience since January 2024. Currently responsible for financial reporting and revenue reconciliation across three restaurant branches. Previous progression at ODAK Technology Trade covered inventory and cash, treasury and accounts receivable, ERP and general accounting (Data Link ERP), import documentation, and part-time accounting control and expense review.
 
 Bachelor of Commerce in Accounting, Benha University (2018–2022). Arabic is my native language; English is limited working proficiency with professional reading.
 
-> Every workbook in these repositories uses clearly marked fictional SAMPLE data. No employer or client data is published.
+> Every workbook and demo in these repositories uses clearly marked fictional SAMPLE data. No employer or client data is published. Web demos are accountant-designed portfolio projects built with AI assistance.
 
 ## Contact
-
 - Portfolio: https://ahmedezzat72.github.io/
 - LinkedIn: https://www.linkedin.com/in/ahmedezzat72/
 - Email: ahmedezzat4545@gmail.com
